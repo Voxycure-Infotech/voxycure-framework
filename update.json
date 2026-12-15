@@ -1,0 +1,9 @@
+{
+	"version": "3.1.0",
+	"package": "https://github.com/Voxycure-Infotech/voxycure-framework/releases/download/v3.1.0/voxycure-framework.zip",
+	"tested": "7.2",
+	"requires": "6.0",
+	"requires_php": "8.0",
+	"released": "2026-12-15",
+	"changelog": "<h4>3.1.0</h4><ul><li>New versions now come from GitHub and appear on the normal WordPress Plugins and Updates screens, with automatic updates. Sites on an older version need this release uploaded once.</li><li>Added <code>help</code> text to every standard field and <code>min</code>, <code>max</code> and <code>step</code> to number fields.</li><li>New option page screen: side navigation with groups and icons, search through labels, help and saved text, a card for each section, unsaved changes, Discard, Restore defaults and Ctrl+S.</li><li>Added <code>sections</code> to option pages with title, description, icon, columns, conditions and folding. Tabs accept <code>group</code>, <code>icon</code>, <code>description</code> and <code>keywords</code>.</li><li>Added <code>$registry-&gt;extend_option_page()</code>, so a theme, child theme or plugin can add or change tabs, sections and fields on any option page. Use <code>order</code> to position them.</li><li>Added the <code>note</code> field for text and links between settings, <code>width</code> for fields on option pages and inside repeater rows, and custom controls on option pages.</li><li>Option page tabs now sit at the side. Set <code>tab_alignment</code> to <code>horizontal</code> to keep them on top.</li><li>Fixed option pages overwriting saved values with empty ones after the settings failed to load.</li><li>Fixed option pages where two tabs use the same field key. Each tab now keeps its own value.</li></ul>"
+}

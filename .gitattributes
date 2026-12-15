@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.mp4 binary
+
+# The release ZIP holds the plugin only.
+/.gitattributes export-ignore
+/.github export-ignore
+/docs export-ignore
+/README.md export-ignore
+/update.json export-ignore

@@ -1,0 +1,42 @@
+# A push with a new version number becomes a release. Websites read update.json from the latest release.
+name: Release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Look for a new version
+        id: version
+        run: |
+          version="$(jq -r .version update.json)"
+          grep -qx " \* Version: $version" voxycure-framework.php
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if gh release view "v$version" > /dev/null 2>&1; then
+            echo "::notice::Version $version is already released. Websites only update to a higher version."
+          else
+            echo "new=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Pack the plugin
+        if: steps.version.outputs.new == 'yes'
+        run: git archive --format=zip --prefix=voxycure-framework/ --output=voxycure-framework.zip HEAD
+
+      - name: Publish
+        if: steps.version.outputs.new == 'yes'
+        run: |
+          gh release create "v${{ steps.version.outputs.version }}" voxycure-framework.zip update.json \
+            --target "$GITHUB_SHA" --title "Voxycure Framework ${{ steps.version.outputs.version }}" \
+            --notes-file .github/release-notes.md
