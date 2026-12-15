@@ -9,7 +9,7 @@ Check a project on staging, ship matching PHP and editor assets, and recover saf
 | Package | Destination |
 | --- | --- |
 | Framework plugin ZIP | WordPress Plugins → Add Plugin → Upload Plugin. Keep the folder voxycure-framework. Verify build/admin and build/css exist. |
-| Documentation ZIP | Standalone PHP site. Extract to a separate web directory. Preserve .htaccess files and configure DOCS\_SITE\_URL when needed. |
+| Theme ZIP | WordPress Appearance → Themes → Add Theme → Upload Theme. Let it [ask for the plugin](../getting-started/require-plugin.md) and test it on a site without the plugin. |
 
 ## Record a baseline
 

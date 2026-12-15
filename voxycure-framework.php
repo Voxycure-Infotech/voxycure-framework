@@ -2,7 +2,7 @@
 
 /**
  * Plugin Name: Voxycure Framework
- * Plugin URI: https://framework.voxycureinfotech.com/
+ * Plugin URI: https://github.com/Voxycure-Infotech/voxycure-framework
  * Description: A code-first framework for WordPress blocks, fields, post types, taxonomies, and option pages.
  * Version: 3.1.0
  * Author: Voxycure Infotech

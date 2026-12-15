@@ -34,14 +34,14 @@ With Voxycure Framework, you can:
 * Create reusable components for use across multiple pages.
 * Control where blocks are available in the editor.
 
-[View the documentation](https://framework.voxycureinfotech.com/)
+[View the documentation](https://github.com/Voxycure-Infotech/voxycure-framework/tree/main/docs)
 
 == Installation ==
 
 1. Download `voxycure-framework.zip` from the [latest release on GitHub](https://github.com/Voxycure-Infotech/voxycure-framework/releases/latest) and upload it in **Plugins > Add Plugin > Upload Plugin**.
 2. Activate **Voxycure Framework** from **Plugins → Installed Plugins**.
 3. Add your registrations to a theme or companion plugin using the `voxycure/register` action.
-4. Follow the [First project tutorial](https://framework.voxycureinfotech.com/getting-started/first-project) to verify the setup.
+4. Follow the [First project tutorial](https://github.com/Voxycure-Infotech/voxycure-framework/blob/main/docs/getting-started/first-project.md) to verify the setup.
 
 There is intentionally no Voxycure builder menu after activation. WordPress displays the native editor screens created by your PHP registrations.
 
@@ -61,7 +61,13 @@ Voxycure passes its registry object to callbacks attached to `voxycure/register`
         // Register blocks, fields, post types, taxonomies, or option pages here.
     });
 
-[Read the Registry API guide](https://framework.voxycureinfotech.com/core/registry)
+[Read the Registry API guide](https://github.com/Voxycure-Infotech/voxycure-framework/blob/main/docs/core/registry.md)
+
+= How can my theme require this plugin? =
+
+Copy one file into your theme. It shows administrators a notice that installs, updates or activates Voxycure Framework with one click, so your clients only need the theme.
+
+[Read the guide for theme developers](https://github.com/Voxycure-Infotech/voxycure-framework/blob/main/docs/getting-started/require-plugin.md)
 
 = Do I need Node.js, npm, or a build step? =
 
@@ -81,7 +87,7 @@ Yes. Set `cache_ttl` on an individual block registration. Caching is disabled by
 
 Only cache public output. Logged-in users, previews and REST requests bypass the shared HTML cache. Reuse across requests requires a persistent object cache.
 
-[Read the output caching guide](https://framework.voxycureinfotech.com/blocks/caching)
+[Read the output caching guide](https://github.com/Voxycure-Infotech/voxycure-framework/blob/main/docs/blocks/caching.md)
 
 = How can I preview a PHP block while editing? =
 
@@ -105,13 +111,13 @@ Set `inner_blocks` to true or provide an array with `allowed_blocks`, `template`
 
 Open **Components → Add New**, build a section with WordPress blocks, and publish it. Then insert the **Reusable Component** block on any compatible block-editor screen and select that component. Updating the component updates every placement. Components use native private WordPress posts; they are not sent to Voxycure and do not have public URLs.
 
-[Read the Reusable Components guide](https://framework.voxycureinfotech.com/blocks/reusable-components)
+[Read the Reusable Components guide](https://github.com/Voxycure-Infotech/voxycure-framework/blob/main/docs/blocks/reusable-components.md)
 
 = Does it work with WooCommerce? =
 
 Yes. Register a product field group with `post_types => ['product']` and `editor => 'woocommerce'`. Voxycure renders supported controls in WooCommerce Product data tabs and saves them through the WooCommerce product object. The documentation also explains HPOS-safe data access and dynamic blocks for Single Product templates.
 
-[Read the WooCommerce guides](https://framework.voxycureinfotech.com/integrations/woocommerce)
+[Read the WooCommerce guides](https://github.com/Voxycure-Infotech/voxycure-framework/blob/main/docs/integrations/woocommerce.md)
 
 WooCommerce groups skip WordPress REST meta registration by default. Set `show_in_rest` to true on a product field group only when those fields are suitable for REST exposure.
 
@@ -127,9 +133,14 @@ Editor previews, relationship searches and settings screens use the site's WordP
 
 Full documentation, field references, copyable examples, architecture explanations, and WordPress/WooCommerce integration guides are available at:
 
-[https://framework.voxycureinfotech.com/](https://framework.voxycureinfotech.com/)
+[https://github.com/Voxycure-Infotech/voxycure-framework/tree/main/docs](https://github.com/Voxycure-Infotech/voxycure-framework/tree/main/docs)
 
 == Changelog ==
+
+= Unreleased =
+* Added a ready-made file and a guide for theme developers: a theme can now ask for the plugin and install, update or activate it with one click.
+* Added `AGENTS.md`, a guide that helps AI assistants write correct code for the plugin.
+* Links to the documentation now open on GitHub.
 
 = 3.1.0 =
 

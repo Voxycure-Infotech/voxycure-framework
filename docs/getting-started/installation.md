@@ -18,6 +18,11 @@ Every version is published on the [releases page on GitHub](https://github.com/V
 > 
 > For reusable projects, keep registrations in a small companion plugin so changing themes does not unregister content types.
 
+> [!TIP]
+> **Giving a theme to clients?**
+> 
+> Your theme can ask for the plugin and install it with one click. See [require the plugin in your theme](../getting-started/require-plugin.md).
+
 ## Manual installation
 
 Download a packaged Voxycure release, upload its `voxycure-framework` folder to `wp-content/plugins/`, and activate it in WordPress. Do not install the unbuilt source repository on a client site and do not run npm commands inside the installed plugin.

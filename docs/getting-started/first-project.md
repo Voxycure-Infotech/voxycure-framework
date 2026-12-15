@@ -48,4 +48,4 @@ Create a Project in WordPress. The document settings panel is loaded only in the
 
 ---
 
-Previous: [Installation](../getting-started/installation.md) | Next: [Architecture and lifecycle](../getting-started/architecture.md)
+Previous: [Installation](../getting-started/installation.md) | Next: [Require the plugin in your theme](../getting-started/require-plugin.md)

@@ -1,8 +1,10 @@
-# Voxycure Framework Developer Resources
+# Voxycure Framework documentation
 
 Build WordPress blocks with live PHP previews, nested content and design controls. Learn about fields, post types, taxonomies, options and WooCommerce.
 
-Version 3.1.0.
+## For AI assistants
+
+- [Guide for AI assistants](ai.md): The rules, the full API, the shape of every saved value and one tested example.
 
 ## Getting started
 
@@ -11,6 +13,7 @@ Version 3.1.0.
 - [Build a services block](getting-started/services.md): Create a working companion plugin with a PHP preview, a repeatable service list and an optional link on each row.
 - [Installation](getting-started/installation.md): Install the framework and place project definitions in code that loads after the plugin.
 - [First project](getting-started/first-project.md): Register a post type, attach structured fields, and read the saved values in a theme template.
+- [Require the plugin in your theme](getting-started/require-plugin.md): Add one file to your theme that installs, updates or activates the plugin with one click, so clients only need the theme.
 - [Architecture](getting-started/architecture.md): Understand when definitions load, when WordPress registers them, and how content is persisted.
 
 ## Core concepts

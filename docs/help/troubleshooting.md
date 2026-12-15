@@ -11,6 +11,10 @@ Common registration, editor, persistence, template, and caching problems.
 - Use a unique sanitized slug or block ID.
 - Ensure the target post type exists and `show_in_rest` is enabled.
 
+## Fatal error when the plugin is off
+
+A theme template calls a `voxycure_*` function while the plugin is missing or inactive. Check `function_exists()` first and let your theme [ask for the plugin](../getting-started/require-plugin.md).
+
 ## Field does not save
 
 - Confirm `field_key` is present and stable.

@@ -39,4 +39,4 @@ Use [editor\_scope](../blocks/settings.md) to control where authors can insert a
 
 ---
 
-Previous: [Voxycure Framework Developer Resources](../getting-started/introduction.md) | Next: [Build a sortable services block](../getting-started/services.md)
+Previous: [Introduction](../getting-started/introduction.md) | Next: [Build a sortable services block](../getting-started/services.md)

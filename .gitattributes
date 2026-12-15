@@ -6,4 +6,6 @@
 /.github export-ignore
 /docs export-ignore
 /README.md export-ignore
+/llms.txt export-ignore
+/llms-full.txt export-ignore
 /update.json export-ignore

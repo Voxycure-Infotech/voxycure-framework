@@ -1,6 +1,6 @@
 [Documentation](../README.md) / Getting started
 
-# Voxycure Framework Developer Resources
+# Introduction
 
 A lightweight, code-first toolkit for building WordPress themes with dynamic blocks, structured fields, content types, and settings pages.
 

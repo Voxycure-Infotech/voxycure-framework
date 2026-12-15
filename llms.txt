@@ -1,0 +1,101 @@
+# Voxycure Framework
+
+> A code-first WordPress plugin. Developers register blocks, fields, post types, taxonomies and settings pages in PHP on the voxycure/register action, and editors fill them in on the normal WordPress screens.
+
+Version 3.1.0. Read the guide for AI assistants first. It holds the rules and the full API. The whole documentation in one file: https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/llms-full.txt
+
+Build WordPress blocks with live PHP previews, nested content and design controls. Learn about fields, post types, taxonomies, options and WooCommerce.
+
+## For AI assistants
+
+- [Guide for AI assistants](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/ai.md): The rules, the full API, the shape of every saved value and one tested example.
+
+## Getting started
+
+- [Introduction](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/getting-started/introduction.md): A lightweight, code-first toolkit for building WordPress themes with dynamic blocks, structured fields, content types, and settings pages.
+- [Choose a feature](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/getting-started/choose.md): Decide who owns a value, how often it changes and where editors should change it.
+- [Build a services block](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/getting-started/services.md): Create a working companion plugin with a PHP preview, a repeatable service list and an optional link on each row.
+- [Installation](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/getting-started/installation.md): Install the framework and place project definitions in code that loads after the plugin.
+- [First project](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/getting-started/first-project.md): Register a post type, attach structured fields, and read the saved values in a theme template.
+- [Require the plugin in your theme](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/getting-started/require-plugin.md): Add one file to your theme that installs, updates or activates the plugin with one click, so clients only need the theme.
+- [Architecture](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/getting-started/architecture.md): Understand when definitions load, when WordPress registers them, and how content is persisted.
+
+## Core concepts
+
+- [Registry API](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/core/registry.md): The registry is the public entry point for every framework definition.
+- [Modules and discovery](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/core/modules.md): Organize theme registrations into named modules. Load each block’s assets only where its output appears.
+- [Upgrade and migration](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/core/migration.md): Test a code-first theme on the 3.0 release candidate and preview changes to exported Gutenberg content.
+
+## Content types
+
+- [Post types](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/content/post-types.md): Register editor-ready content types using familiar WordPress arguments.
+- [Taxonomies](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/content/taxonomies.md): A beginner-friendly, complete theme example that registers Project types and displays assigned terms.
+
+## Dynamic blocks
+
+- [Registering blocks](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/registering-blocks.md): Build a complete Hero block in a theme: registration, fields, secure PHP rendering, CSS, editor use, and saving.
+- [Live block preview](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/live-preview.md): Render a PHP template as authors type. Try the Small Hero example or enable preview on an existing block.
+- [Block settings](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/settings.md): Choose a rendering mode, configure WordPress design tools, load assets and populate dynamic choices.
+- [Global design tokens](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/design.md): Use the active WordPress theme’s presets for consistent block styles.
+- [Dynamic tags and visibility](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/display.md): Insert public values in block fields and choose when a PHP block renders.
+- [Field tabs and columns](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/field-layout.md): Organize top-level block fields in the canvas and sidebar while keeping the same saved attribute keys.
+- [Dynamic bindings](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/bindings.md): Connect block content to a document field or an explicitly public site setting. Reuse one value across multiple placements.
+- [Block patterns](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/patterns.md): Register reusable starting layouts in the WordPress pattern inserter using PHP.
+- [Reusable Components](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/reusable-components.md): Build a section once with WordPress blocks and place its published content on multiple pages through one dynamic selector block.
+- [PHP templates](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/templates.md): Render attributes safely while keeping markup in your theme.
+- [Attributes & saving](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/attributes.md): Block field values are serialized by WordPress into the block comment stored in post content.
+- [Output caching](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/blocks/caching.md): Opt in to WordPress object-cache storage for expensive, context-stable dynamic output.
+
+## Field reference
+
+- [Overview](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/overview.md): Choose a control, define its value shape and display it in a block, document or option page.
+- [Document field groups](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/groups.md): Attach registered fields to posts, pages, products, or your own REST-enabled post types.
+- [Field builder and React](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/extensions.md): Compose ordinary PHP definitions and pair a custom string field with a React control and validator.
+- [Drag and drop rows](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/row-editor.md): Use drag and drop, touch or keyboard controls to change row order without changing the surrounding Gutenberg block.
+- [Advanced conditions](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/conditional-logic.md): Combine nested AND and OR groups and use the same conditions in your PHP templates.
+- [Text](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/text.md): A single-line value for titles, labels, IDs, and short content.
+- [Relationship](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/relationship.md): Search for posts, pages, WooCommerce products, users or taxonomy terms. Keep the selected IDs in a chosen order.
+- [Flexible content](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/flexible-content.md): Let authors build an ordered list of sections from different PHP-defined layouts. Each section has its own fields and can be duplicated or moved.
+- [Responsive controls](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/responsive.md): Edit numeric values independently for desktop, tablet and mobile, with inheritance between sizes.
+- [Query builder](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/query.md): Let editors choose how many posts to show, how to sort them and which terms to include in a listing.
+- [URL](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/url.md): A web address entered through a URL control.
+- [Email](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/email.md): An email input for public contact details.
+- [Password input](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/password.md): A masked text control. Masking only changes the appearance of the input.
+- [Textarea](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/textarea.md): Multi-line plain text such as summaries, notes, or addresses.
+- [Number](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/number.md): A numeric value stored through the REST API as a number.
+- [Range slider](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/range-slider.md): A visual numeric range control with an optional minimum, maximum, and step.
+- [Toggle](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/toggle.md): A true/false switch for feature flags and display decisions.
+- [Checkbox](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/checkbox.md): A single checkbox stores a boolean. Supplying options turns it into a multiple-choice checkbox group.
+- [Radio](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/radio.md): A single value selected from a short, visible list of choices.
+- [Select](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/select.md): A compact single-choice dropdown.
+- [Multi select](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/multi-select.md): A token-based control for choosing more than one value.
+- [Date](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/date.md): A calendar date value for events, deadlines, or publishing context.
+- [Color](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/color.md): A color picker that stores a CSS color value.
+- [Image](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/image.md): A Media Library selection stored as an object containing an attachment ID and URL.
+- [Gallery](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/gallery.md): An ordered list of Media Library images.
+- [Link button](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/link-button.md): A paired button label and destination URL.
+- [Repeater](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/fields/repeater.md): A repeatable list of rows with a defined child-field schema.
+
+## Options
+
+- [Option pages](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/options/registering-pages.md): Create settings screens from PHP while saving only explicitly registered and sanitized fields.
+- [Tabs & nested values](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/options/tabs.md): Group larger settings screens into predictable nested arrays.
+- [Sections & navigation](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/options/layout.md): Arrange a settings screen in groups, tabs and cards, and extend a screen registered elsewhere.
+
+## API reference
+
+- [Template helpers](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/api/helpers.md): Read native WordPress values with defaults and nested option paths.
+- [REST and permissions](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/api/requests.md): Trace settings, relationship searches, previews and post saves in the browser Network panel.
+- [Hooks & filters](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/api/hooks.md): Adjust definitions, native registration arguments, caching policy, and save behavior.
+- [Security model](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/api/security.md): Understand the trust boundaries and the responsibilities that remain in theme templates.
+
+## Integrations
+
+- [WordPress](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/integrations/wordpress.md): Use Voxycure for concise theme features while following current WordPress block and REST conventions.
+- [Product editor & blocks](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/integrations/woocommerce-product-editor.md): Add fields to WooCommerce Product data and build a dynamic block for the Single Product template.
+- [WooCommerce](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/integrations/woocommerce.md): Keep commerce extensions HPOS-safe and use the supported Blocks extension surfaces.
+
+## Help
+
+- [Troubleshooting](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/help/troubleshooting.md): Common registration, editor, persistence, template, and caching problems.
+- [Test and deploy](https://raw.githubusercontent.com/Voxycure-Infotech/voxycure-framework/main/docs/help/release-checklist.md): Check a project on staging, ship matching PHP and editor assets, and recover safely when definitions change.

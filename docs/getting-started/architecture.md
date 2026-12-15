@@ -17,4 +17,4 @@ Definitions remain in memory for the request. There are no definition-table quer
 
 ---
 
-Previous: [Build your first project feature](../getting-started/first-project.md) | Next: [Registry API](../core/registry.md)
+Previous: [Require the plugin in your theme](../getting-started/require-plugin.md) | Next: [Registry API](../core/registry.md)
